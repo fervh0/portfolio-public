@@ -1,0 +1,515 @@
+<!doctype html>
+<html lang="nl-BE">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact - Ferre Van Hees</title>
+    <link
+      rel="canonical"
+      href="https://ferre-vanhees.netlify.app/contact.html"
+    />
+    <meta
+      name="description"
+      content="Stuur Ferre Van Hees een bericht via het contactformulier voor een vraag over een project, een stagevoorstel of een samenwerking."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="nl_BE" />
+    <meta property="og:site_name" content="Ferre Van Hees" />
+    <meta property="og:title" content="Ferre Van Hees // Contact" />
+    <meta
+      property="og:description"
+      content="Heb je een vraag over een project, een stagevoorstel of een idee voor een samenwerking? Stuur me een bericht via het contactformulier."
+    />
+    <meta
+      property="og:url"
+      content="https://ferre-vanhees.netlify.app/contact.html"
+    />
+    <meta
+      property="og:image"
+      content="https://ferre-vanhees.netlify.app/assets/images/og-image.jpg"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Het logo van Ferre Van Hees op een witte achtergrond"
+    />
+    <link rel="stylesheet" href="css/tailwind.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+      crossorigin=""
+    />
+    <script
+      defer
+      src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+      integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+      crossorigin=""
+    ></script>
+    <script defer src="js/submenu.js"></script>
+    <script defer src="js/contact-kaart.js"></script>
+    <script defer src="js/footer.js"></script>
+    <link
+      rel="icon"
+      href="assets/images/favicon-32.png"
+      sizes="32x32"
+      type="image/png"
+    />
+    <link rel="icon" href="assets/images/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png" />
+    <meta
+      name="theme-color"
+      content="#FFFFFF"
+      media="(prefers-color-scheme: light)"
+    />
+    <meta
+      name="theme-color"
+      content="#39393A"
+      media="(prefers-color-scheme: dark)"
+    />
+    <style type="text/tailwindcss">
+      @custom-variant dark (&:where(.dark, .dark *));
+      @layer base {
+        html {
+          color-scheme: light;
+        }
+        html.dark {
+          color-scheme: dark;
+        }
+      }
+    </style>
+    <script defer src="js/dark-mode.js"></script>
+  </head>
+  <body class="dark:bg-neutral-700 dark:text-white">
+    <a
+      href="#inhoud"
+      class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:px-4 focus:py-2 focus:rounded-xl focus:bg-neutral-700 focus:text-white dark:focus:bg-neutral-500"
+    >
+      Ga naar de inhoud
+    </a>
+    <div class="max-w-6xl mx-auto px-4">
+      <header
+        class="flex flex-wrap items-center justify-end sm:justify-center gap-4 py-6"
+      >
+        <input type="checkbox" id="menu-knop" class="peer sr-only" />
+        <label
+          for="menu-knop"
+          class="cursor-pointer rounded-lg border border-gray-300 px-3 py-2 peer-focus-visible:outline-2 sm:hidden hover:border-gray-400"
+          tabindex="0"
+        >
+          <span class="sr-only">Menu</span>
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke-width="1.5"
+            stroke="currentColor"
+            class="size-6"
+            aria-hidden="true"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"
+            />
+          </svg>
+        </label>
+        <nav
+          aria-label="Hoofdmenu"
+          class="hidden w-full peer-checked:block sm:block sm:w-auto"
+        >
+          <ul
+            class="flex flex-col sm:flex-row gap-3 font-semibold font-inter text-sm items-center"
+          >
+            <li
+              class="rounded-xl hover:bg-neutral-700 hover:text-white dark:hover:bg-neutral-500"
+            >
+              <a
+                href="index.html"
+                class="block py-2 px-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
+              >
+                Home</a
+              >
+            </li>
+            <li
+              class="rounded-xl hover:bg-neutral-700 hover:text-white dark:hover:bg-neutral-500"
+            >
+              <a
+                href="index.html#about"
+                class="block py-2 px-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
+                >Over mij</a
+              >
+            </li>
+            <li
+              class="group relative rounded-xl hover:bg-neutral-700 hover:text-white dark:hover:bg-neutral-500"
+            >
+              <a
+                href="portfolio.html"
+                class="block py-2 px-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
+                >Portfolio</a
+              >
+              <ul
+                class="absolute left-0 top-full z-10 hidden min-w-56 group-hover:block group-focus-within:block p-2 bg-white rounded-lg text-neutral-700 dark:bg-neutral-700 dark:text-white"
+              >
+                <li>
+                  <a
+                    href="project-netwerkbekabeling.html"
+                    class="block rounded-lg px-4 py-2 hover:bg-neutral-700 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 shadow-md dark:hover:bg-neutral-500"
+                  >
+                    WebWiz
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="project-portfolio.html"
+                    class="block rounded-lg px-4 py-2 hover:bg-neutral-700 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 shadow-md dark:hover:bg-neutral-500"
+                  >
+                    Mijn portfoliowebsite
+                  </a>
+                </li>
+                <li>
+                  <a
+                    class="block rounded-lg px-4 py-2 hover:bg-neutral-700 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 shadow-md dark:hover:bg-neutral-500"
+                    href="project-3.html"
+                  >
+                    Project 3
+                  </a>
+                </li>
+                <li>
+                  <a
+                    class="block rounded-lg px-4 py-2 hover:bg-neutral-700 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 shadow-md dark:hover:bg-neutral-500"
+                    href="project-4.html"
+                  >
+                    Project 4
+                  </a>
+                </li>
+                <li>
+                  <a
+                    class="block rounded-lg px-4 py-2 hover:bg-neutral-700 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 shadow-md dark:hover:bg-neutral-500"
+                    href="project-5.html"
+                  >
+                    Project 5
+                  </a>
+                </li>
+                <li>
+                  <a
+                    class="block rounded-lg px-4 py-2 hover:bg-neutral-700 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 shadow-md dark:hover:bg-neutral-500"
+                    href="project-6.html"
+                  >
+                    Project 6
+                  </a>
+                </li>
+              </ul>
+            </li>
+            <li
+              class="rounded-xl bg-neutral-700 text-white hover:bg-neutral-300 hover:text-black dark:bg-neutral-500 dark:hover:bg-neutral-200 dark:hover:text-neutral-700"
+            >
+              <a
+                href="contact.html"
+                aria-current="page"
+                class="flex items-center gap-2 py-2 px-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="size-5"
+                  aria-hidden="true"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M20.25 8.511c.884.284 1.5 1.128 1.5 2.097v4.286c0 1.136-.847 2.1-1.98 2.193-.34.027-.68.052-1.02.072v3.091l-3-3c-1.354 0-2.694-.055-4.02-.163a2.115 2.115 0 0 1-.825-.242m9.345-8.334a2.126 2.126 0 0 0-.476-.095 48.64 48.64 0 0 0-8.048 0c-1.131.094-1.976 1.057-1.976 2.192v4.286c0 .837.46 1.58 1.155 1.951m9.345-8.334V6.637c0-1.621-1.152-3.026-2.76-3.235A48.455 48.455 0 0 0 11.25 3c-2.115 0-4.198.137-6.24.402-1.608.209-2.76 1.614-2.76 3.235v6.226c0 1.621 1.152 3.026 2.76 3.235.577.075 1.157.14 1.74.194V21l4.155-4.155"
+                  />
+                </svg>
+
+                Contact
+              </a>
+            </li>
+            <li
+              class="sm:border-l sm:border-neutral-200 sm:ml-2 sm:pl-2 dark:sm:border-neutral-500"
+            >
+              <button
+                type="button"
+                id="modus-knop"
+                aria-label="Donkere modus"
+                class="rounded-xl hover:bg-neutral-700 hover:text-white dark:hover:bg-neutral-500 block py-2 px-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
+              >
+                <svg
+                  id="maan"
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="size-5 hidden"
+                  aria-hidden="true"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z"
+                  />
+                </svg>
+
+                <svg
+                  id="zon"
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="size-5"
+                  aria-hidden="true"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M12 3v2.25m6.364.386-1.591 1.591M21 12h-2.25m-.386 6.364-1.591-1.591M12 18.75V21m-4.773-4.227-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0Z"
+                  />
+                </svg>
+              </button>
+            </li>
+          </ul>
+        </nav>
+      </header>
+      <div class="grid items-start gap-8 lg:grid-cols-3">
+        <main class="lg:col-span-2" id="inhoud">
+          <h1
+            class="font-futura font-bold text-4xl text-neutral-700 mb-1 dark:text-white"
+          >
+            Contact
+          </h1>
+          <p
+            class="font-inter text-lg text-stone-600 tracking-wide dark:text-white"
+          >
+            Heb je een vraag over mijn projecten, een stagevoorstel of een idee
+            om samen te werken? Stuur me gerust een bericht.
+          </p>
+          <form
+            name="contact"
+            method="post"
+            data-netlify="true"
+            class="mt-6"
+            netlify-honeypot="bot-field"
+          >
+            <div class="grid gap-4 sm:grid-cols-2 mb-5">
+              <div>
+                <label for="naam" class="mb-1"
+                  >Naam
+                  <span
+                    class="font-inter text-red-700 dark:text-red-300"
+                    aria-hidden="true"
+                    >*</span
+                  ></label
+                >
+                <input
+                  type="text"
+                  name="naam"
+                  id="naam"
+                  class="px-3 py-2 border w-full border-gray-300 rounded-lg user-invalid:border-red-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:user-invalid:border-red-300"
+                  required
+                />
+              </div>
+              <div>
+                <label for="email" class="mb-1"
+                  >E-mailadres
+                  <span
+                    class="text-red-700 dark:text-red-300"
+                    aria-hidden="true"
+                    >*</span
+                  ></label
+                >
+                <input
+                  type="email"
+                  name="email"
+                  id="email"
+                  aria-describedby="email-hulp"
+                  required
+                  autocomplete="email"
+                  class="px-3 py-2 peer border border-gray-300 user-invalid:border-red-700 w-full rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:user-invalid:border-red-300"
+                />
+                <p
+                  id="email-hulp"
+                  class="font-inter text-xs text-neutral-700 italic dark:text-white"
+                >
+                  Bijvoorbeeld: joske@vermeulen.be
+                </p>
+                <p
+                  class="font-inter mt-1 hidden text-xs font-semibold text-red-700 peer-user-invalid:block dark:text-red-300"
+                >
+                  Dit e-mailadres klopt niet. <br />
+                  Vul het in zoals naam@voorbeeld.be
+                </p>
+              </div>
+              <div>
+                <label for="onderwerp" class="mb-1">Onderwerp</label>
+                <select
+                  name="onderwerp"
+                  id="onderwerp"
+                  class="px-3 py-2 peer border border-gray-300 user-invalid:border-red-700 w-full rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:user-invalid:border-red-300"
+                >
+                  <option
+                    value=""
+                    class="font-inter text-neutral-700 dark:bg-neutral-700 dark:text-white"
+                  >
+                    Maak een keuze
+                  </option>
+                  <option
+                    value="Stage"
+                    class="font-inter text-neutral-700 dark:bg-neutral-700 dark:text-white"
+                  >
+                    Stage
+                  </option>
+                  <option
+                    value="Samenwerking"
+                    class="font-inter text-neutral-700 dark:bg-neutral-700 dark:text-white"
+                  >
+                    Samenwerking
+                  </option>
+                  <option
+                    value="Vraag over een project"
+                    class="font-inter text-neutral-700 dark:bg-neutral-700 dark:text-white"
+                  >
+                    Vraag over een project
+                  </option>
+                  <option
+                    value="Overige"
+                    class="font-inter text-neutral-700 dark:bg-neutral-700 dark:text-white"
+                  >
+                    Overige
+                  </option>
+                </select>
+              </div>
+            </div>
+            <div class="mb-5">
+              <label for="bericht"
+                >Je bericht
+                <span class="text-red-700 dark:text-red-300" aria-hidden="true"
+                  >*</span
+                ></label
+              >
+              <textarea
+                name="bericht"
+                id="bericht"
+                class="px-3 py-2 peer border border-gray-300 user-invalid:border-red-700 w-full rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:user-invalid:border-red-300"
+                required
+                rows="5"
+              ></textarea>
+            </div>
+            <div class="flex items-center gap-2 mb-3">
+              <input
+                type="checkbox"
+                name="toestemming"
+                id="toestemming"
+                class="size-4 user-invalid:border-red-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:user-invalid:border-red-300"
+                required
+              />
+              <label
+                for="toestemming"
+                class="font-inter text-neutral-700 dark:text-white"
+                >Ik ga akkoord met de
+                <a
+                  href="privacy.html"
+                  target="_blank"
+                  class="font-inter text-neutral-700 underline hover:text-black focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:text-white dark:hover:text-gray-300"
+                  >privacy overeenkomst</a
+                >.
+                <span class="text-red-700 dark:text-red-300" aria-hidden="true"
+                  >*</span
+                ></label
+              >
+            </div>
+            <div>
+              <p class="hidden">
+                <label
+                  >(Niet invullen als je een mens bent!)
+                  <input type="text" name="bot-field"
+                /></label>
+              </p>
+            </div>
+            <div>
+              <button
+                type="submit"
+                class="bg-neutral-700 text-white font-bold py-2 px-4 rounded-lg hover:bg-stone-300 hover:text-neutral-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 mb-2 flex gap-2 items-center dark:border dark:border-gray-200"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="size-5"
+                  aria-hidden="true"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M15.59 14.37a6 6 0 0 1-5.84 7.38v-4.8m5.84-2.58a14.98 14.98 0 0 0 6.16-12.12A14.98 14.98 0 0 0 9.631 8.41m5.96 5.96a14.926 14.926 0 0 1-5.841 2.58m-.119-8.54a6 6 0 0 0-7.381 5.84h4.8m2.581-5.84a14.927 14.927 0 0 0-2.58 5.84m2.699 2.7c-.103.021-.207.041-.311.06a15.09 15.09 0 0 1-2.448-2.448 14.9 14.9 0 0 1 .06-.312m-2.24 2.39a4.493 4.493 0 0 0-1.757 4.306 4.493 4.493 0 0 0 4.306-1.758M16.5 9a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0Z"
+                  />
+                </svg>
+
+                Verstuur bericht
+              </button>
+            </div>
+          </form>
+        </main>
+        <aside
+          class="lg:border-l lg:border-gray-200 lg:pl-6 dark:border-neutral-500"
+        >
+          <h2
+            class="font-futura text-xl font-bold text-neutral-700 dark:text-white"
+          >
+            Mijn regio
+          </h2>
+          <p class="mt-1 font-inter text-neutral-600 dark:text-white">
+            Antwerpen en omgeving
+          </p>
+          <div
+            id="contact-kaart"
+            class="relative z-0 mt-4 h-60 rounded-lg"
+          ></div>
+        </aside>
+      </div>
+      <footer
+        class="grid grid-cols-1 items-end gap-4 border-t border-gray-200 mt-6 py-4 lg:grid-cols-3 dark:border-neutral-500"
+      >
+        <div class="lg:col-start-2">
+          <ul class="flex flex-wrap justify-center gap-2">
+            <li>
+              <a
+                href="index.html"
+                class="block py-3 px-6 border-b font-inter font-semibold text-neutral-700 text-sm drop-shadow hover:text-black focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:text-white dark:border-neutral-500 dark:hover:text-gray-300"
+                >Home</a
+              >
+            </li>
+            <li>
+              <a
+                href="index.html#about"
+                class="block py-3 px-6 border-b font-inter font-semibold text-neutral-700 text-sm drop-shadow hover:text-black focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:text-white dark:border-neutral-500 dark:hover:text-gray-300"
+                >Over mij</a
+              >
+            </li>
+            <li>
+              <a
+                href="portfolio.html"
+                class="block py-3 px-6 border-b font-inter font-semibold text-neutral-700 text-sm drop-shadow hover:text-black focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:text-white dark:border-neutral-500 dark:hover:text-gray-300"
+                >Portfolio</a
+              >
+            </li>
+          </ul>
+        </div>
+        <div class="text-center leading-tight lg:col-start-3 lg:text-right">
+          <p class="font-inter text-xs">
+            &copy; <span data-jaar>2026</span> Ferre Van Hees
+          </p>
+          <p class="font-inter text-xs">Alle rechten voorbehouden.</p>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>

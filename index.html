@@ -1,0 +1,489 @@
+<!doctype html>
+<html lang="nl-BE">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home - Ferre Van Hees</title>
+    <link rel="canonical" href="https://ferre-vanhees.netlify.app/" />
+    <meta
+      name="description"
+      content="De portfolio website van Ferre Van Hees, student systeem- en netwerkbeheer aan de AP Hogeschool. Bekijk mijn projecten of neem contact op."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="nl_BE" />
+    <meta property="og:site_name" content="Ferre Van Hees" />
+    <meta
+      property="og:title"
+      content="Ferre Van Hees // Systeem- en netwerkbeheer"
+    />
+    <meta
+      property="og:description"
+      content="Ik studeer systeem- en netwerkbeheer aan AP Hogeschool. Leer me kennen en bekijk waar ik aan werk."
+    />
+    <meta property="og:url" content="https://ferre-vanhees.netlify.app/" />
+    <meta
+      property="og:image"
+      content="https://ferre-vanhees.netlify.app/assets/images/og-image.jpg"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Het logo van Ferre Van Hees op een witte achtergrond"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Ferre Van Hees",
+        "url": "https://ferre-vanhees.netlify.app/",
+        "jobTitle": "Student systeem- en netwerkbeheer",
+        "affiliation": {
+          "@type": "CollegeOrUniversity",
+          "name": "AP Hogeschool"
+        },
+        "knowsAbout": [
+          "Systeembeheer",
+          "Netwerkbeheer",
+          "Netwerkbekabeling",
+          "Cisco Packet Tracer",
+          "Virtualisatie met VMware",
+          "Python",
+          "HTML",
+          "Tailwind CSS",
+          "MySQL"
+        ],
+        "sameAs": ["https://github.com/fervh0"]
+      }
+    </script>
+    <link rel="stylesheet" href="css/tailwind.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script defer src="js/submenu.js"></script>
+    <script defer src="js/footer.js"></script>
+    <link
+      rel="icon"
+      href="assets/images/favicon-32.png"
+      sizes="32x32"
+      type="image/png"
+    />
+    <link rel="icon" href="assets/images/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png" />
+    <meta
+      name="theme-color"
+      content="#FFFFFF"
+      media="(prefers-color-scheme: light)"
+    />
+    <meta
+      name="theme-color"
+      content="#39393A"
+      media="(prefers-color-scheme: dark)"
+    />
+    <style type="text/tailwindcss">
+      @custom-variant dark (&:where(.dark, .dark *));
+      @layer base {
+        html {
+          color-scheme: light;
+        }
+        html.dark {
+          color-scheme: dark;
+        }
+      }
+    </style>
+    <script defer src="js/dark-mode.js"></script>
+  </head>
+  <body class="dark:bg-neutral-700 dark:text-white">
+    <a
+      href="#inhoud"
+      class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:px-4 focus:py-2 focus:rounded-xl focus:bg-neutral-700 focus:text-white dark:focus:bg-neutral-500"
+    >
+      Ga naar de inhoud
+    </a>
+    <div class="max-w-6xl mx-auto px-4">
+      <header
+        class="flex flex-wrap items-center justify-end sm:justify-center gap-4 py-6 mb-5"
+      >
+        <input type="checkbox" id="menu-knop" class="peer sr-only" />
+        <label
+          for="menu-knop"
+          class="cursor-pointer rounded-lg border border-gray-300 px-3 py-2 peer-focus-visible:outline-2 sm:hidden hover:border-gray-400"
+        >
+          <span class="sr-only">Menu</span>
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke-width="1.5"
+            stroke="currentColor"
+            class="size-6"
+            aria-hidden="true"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"
+            />
+          </svg>
+        </label>
+        <nav
+          aria-label="Hoofdmenu"
+          class="hidden w-full peer-checked:block sm:block sm:w-auto"
+        >
+          <ul
+            class="flex flex-col sm:flex-row gap-3 font-semibold font-inter text-sm items-center"
+          >
+            <li
+              class="rounded-xl bg-neutral-700 text-white hover:bg-neutral-300 hover:text-black dark:bg-neutral-500 dark:hover:bg-neutral-200 dark:hover:text-neutral-700"
+            >
+              <a
+                href="index.html"
+                aria-current="page"
+                class="flex gap-2 items-center px-4 py-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="size-5"
+                  aria-hidden="true"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="m6.75 7.5 3 2.25-3 2.25m4.5 0h3m-9 8.25h13.5A2.25 2.25 0 0 0 21 18V6a2.25 2.25 0 0 0-2.25-2.25H5.25A2.25 2.25 0 0 0 3 6v12a2.25 2.25 0 0 0 2.25 2.25Z"
+                  />
+                </svg>
+
+                Home
+              </a>
+            </li>
+            <li
+              class="rounded-xl hover:bg-neutral-700 hover:text-white dark:hover:bg-neutral-500"
+            >
+              <a
+                href="#about"
+                class="block py-2 px-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
+                >Over mij</a
+              >
+            </li>
+            <li
+              class="group relative rounded-xl hover:bg-neutral-700 hover:text-white dark:hover:bg-neutral-500"
+            >
+              <a
+                href="portfolio.html"
+                class="block py-2 px-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
+                >Portfolio</a
+              >
+              <ul
+                class="absolute left-0 top-full z-10 hidden min-w-56 group-hover:block group-focus-within:block bg-white rounded-lg p-2 text-neutral-700 dark:bg-neutral-700 dark:text-white"
+              >
+                <li>
+                  <a
+                    href="project-netwerkbekabeling.html"
+                    class="block rounded-lg px-4 py-2 hover:bg-neutral-700 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 shadow-md dark:hover:bg-neutral-500"
+                  >
+                    WebWiz
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="project-portfolio.html"
+                    class="block rounded-lg px-4 py-2 hover:bg-neutral-700 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 shadow-md dark:hover:bg-neutral-500"
+                  >
+                    Mijn portfoliowebsite
+                  </a>
+                </li>
+                <li>
+                  <a
+                    class="block rounded-lg px-4 py-2 hover:bg-neutral-700 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 shadow-md dark:hover:bg-neutral-500"
+                    href="project-3.html"
+                  >
+                    Project 3
+                  </a>
+                </li>
+                <li>
+                  <a
+                    class="block rounded-lg px-4 py-2 hover:bg-neutral-700 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 shadow-md dark:hover:bg-neutral-500"
+                    href="project-4.html"
+                  >
+                    Project 4
+                  </a>
+                </li>
+                <li>
+                  <a
+                    class="block rounded-lg px-4 py-2 hover:bg-neutral-700 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 shadow-md dark:hover:bg-neutral-500"
+                    href="project-5.html"
+                  >
+                    Project 5
+                  </a>
+                </li>
+                <li>
+                  <a
+                    class="block rounded-lg px-4 py-2 hover:bg-neutral-700 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 shadow-md dark:hover:bg-neutral-500"
+                    href="project-6.html"
+                  >
+                    Project 6
+                  </a>
+                </li>
+              </ul>
+            </li>
+            <li
+              class="rounded-xl hover:bg-neutral-700 hover:text-white dark:hover:bg-neutral-500"
+            >
+              <a
+                href="contact.html"
+                class="block py-2 px-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
+                >Contact</a
+              >
+            </li>
+            <li
+              class="sm:border-l sm:border-neutral-200 sm:ml-2 sm:pl-2 dark:sm:border-neutral-500"
+            >
+              <button
+                type="button"
+                id="modus-knop"
+                aria-label="Donkere modus"
+                class="rounded-xl hover:bg-neutral-700 hover:text-white dark:hover:bg-neutral-500 block py-2 px-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
+              >
+                <svg
+                  id="maan"
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="size-5 hidden"
+                  aria-hidden="true"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z"
+                  />
+                </svg>
+
+                <svg
+                  id="zon"
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="size-5"
+                  aria-hidden="true"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M12 3v2.25m6.364.386-1.591 1.591M21 12h-2.25m-.386 6.364-1.591-1.591M12 18.75V21m-4.773-4.227-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0Z"
+                  />
+                </svg>
+              </button>
+            </li>
+          </ul>
+        </nav>
+      </header>
+      <div class="mx-auto w-full max-w-6xl mb-5" id="inhoud">
+        <img
+          src="assets/images/NetwerkbeheerWerkbankMetNaam.jpg"
+          alt="Netwerkswitch met blauwe netwerkkabels op een werkbank"
+          class="block w-full h-auto shadow-lg shadow-black/30"
+          width="1944"
+          height="809"
+        />
+      </div>
+      <div class="lg:grid lg:grid-cols-4 lg:items-start lg:gap-8">
+        <main class="lg:col-span-3">
+          <section id="about" class="grid gap-8">
+            <div
+              class="grid grid-cols-1 sm:grid-cols-3 items-center gap-3 sm:gap-6"
+            >
+              <div class="sm:col-span-2">
+                <h1
+                  class="py-4 text-4xl font-bold font-futura text-neutral-700 dark:text-white"
+                >
+                  Systeem- en netwerkbeheer met interesse in cybersecurity.
+                </h1>
+
+                <p class="py-4 font-inter">
+                  Ik volg de graduaatsopleiding Systeem &amp; Netwerkbeheer aan
+                  AP Hogeschool Antwerpen. Met die technische achtergrond wil ik
+                  me later specialiseren in digitaal onderzoek en bijdragen aan
+                  de bestrijding van cybercriminaliteit.
+                </p>
+              </div>
+              <div
+                class="w-full max-w-64 sm:max-w-40 justify-self-center sm:justify-self-end"
+              >
+                <img
+                  src="assets/images/personalfoto.jpg"
+                  width="1536"
+                  height="1024"
+                  alt="Een AI bewerkte foto van Ferre met een jasje aan."
+                  class="block aspect-square w-full object-cover object-right shadow-lg shadow-black/30"
+                />
+              </div>
+            </div>
+            <div
+              class="grid grid-cols-1 sm:grid-cols-3 items-center gap-3 sm:gap-6"
+            >
+              <div class="col-span-2">
+                <h2
+                  class="pt-4 font-futura text-xl font-bold text-neutral-700 dark:text-white"
+                >
+                  Mijn hobby's
+                </h2>
+                <p class="py-4 font-inter">
+                  Naast mijn studies werk ik als barman in een steakrestaurant,
+                  waar ik veel met mensen in contact kom en het op drukke
+                  momenten flink doorwerken is. Buiten mijn werk en studies maak
+                  ik elke dag tijd om te sporten. Ik wissel lopen, zwemmen,
+                  fitness en thaibox af en liep onlangs mijn eerste marathon.
+                </p>
+              </div>
+              <div
+                class="w-full max-w-64 sm:max-w-40 justify-self-center sm:justify-self-end"
+              >
+                <img
+                  src="assets/images/marathonfoto.jpg"
+                  width="2666"
+                  height="4000"
+                  alt="Ferre Van Hees die poseert tijdens een marathon"
+                  class="block aspect-square w-full object-cover object-top shadow-lg shadow-black/30"
+                />
+              </div>
+            </div>
+          </section>
+          <div class="grid gap-2 mt-4">
+            <h2
+              class="mb-2 font-futura text-xl font-bold text-neutral-700 dark:text-white"
+            >
+              Technische vaardigheden
+            </h2>
+            <div class="mb-2">
+              <h3
+                class="mb-2 font-inter text-sm font-semibold text-neutral-700 border-t border-neutral-200 pt-4 dark:text-white dark:border-neutral-500"
+              >
+                Systeem- en netwerkbeheer
+              </h3>
+              <ul class="flex flex-wrap gap-2">
+                <li
+                  class="py-1 px-4 bg-neutral-700 text-white font-medium text-sm font-inter rounded-2xl shadow-md shadow-black/25"
+                >
+                  Netwerkbeheer
+                </li>
+                <li
+                  class="py-1 px-4 bg-neutral-700 text-white font-medium text-sm font-inter rounded-2xl shadow-md shadow-black/25"
+                >
+                  Cisco Packet Tracer
+                </li>
+                <li
+                  class="py-1 px-4 bg-neutral-700 text-white font-medium text-sm font-inter rounded-2xl shadow-md shadow-black/25"
+                >
+                  Virtualisatie met VMware
+                </li>
+              </ul>
+            </div>
+            <div class="mb-2">
+              <h3
+                class="mb-2 font-inter text-sm font-semibold text-neutral-700 dark:text-white"
+              >
+                Programmeren, web en databanken
+              </h3>
+              <ul class="flex flex-wrap gap-2">
+                <li
+                  class="py-1 px-4 bg-neutral-700 text-white font-medium text-sm font-inter rounded-2xl shadow-md shadow-black/25"
+                >
+                  Python
+                </li>
+                <li
+                  class="py-1 px-4 bg-neutral-700 text-white font-medium text-sm font-inter rounded-2xl shadow-md shadow-black/25"
+                >
+                  HTML
+                </li>
+                <li
+                  class="py-1 px-4 bg-neutral-700 text-white font-medium text-sm font-inter rounded-2xl shadow-md shadow-black/25"
+                >
+                  Tailwind CSS
+                </li>
+                <li
+                  class="py-1 px-4 bg-neutral-700 text-white font-medium text-sm font-inter rounded-2xl shadow-md shadow-black/25"
+                >
+                  MySQL
+                </li>
+              </ul>
+            </div>
+            <div
+              class="mb-6 border-b border-neutral-200 pb-4 dark:border-neutral-500 lg:border-b-0 lg:mb-0 lg:pb-0"
+            >
+              <h3
+                class="mb-2 font-inter text-sm font-semibold text-neutral-700 dark:text-white"
+              >
+                3D, video en beeld
+              </h3>
+              <ul class="flex flex-wrap gap-2">
+                <li
+                  class="py-1 px-4 bg-neutral-700 text-white font-medium text-sm font-inter rounded-2xl shadow-md shadow-black/25"
+                >
+                  Blender
+                </li>
+                <li
+                  class="py-1 px-4 bg-neutral-700 text-white font-medium text-sm font-inter rounded-2xl shadow-md shadow-black/25"
+                >
+                  Adobe Substance 3D Painter
+                </li>
+                <li
+                  class="py-1 px-4 bg-neutral-700 text-white font-medium text-sm font-inter rounded-2xl shadow-md shadow-black/25"
+                >
+                  Video bewerking (basis)
+                </li>
+                <li
+                  class="py-1 px-4 bg-neutral-700 text-white font-medium text-sm font-inter rounded-2xl shadow-md shadow-black/25"
+                >
+                  Adobe Photoshop
+                </li>
+              </ul>
+            </div>
+          </div>
+        </main>
+        <aside
+          class="flex flex-col items-start gap-3 mt-4 pb-4 lg:border-l lg:border-gray-200 lg:pl-6 dark:border-neutral-500"
+        >
+          <h2
+            class="font-futura text-xl font-bold text-neutral-700 dark:text-white"
+          >
+            Projecten
+          </h2>
+          <p class="mt-2 font-inter text-sm leading-relaxed">
+            Ik ben nog student en zit zeker niet stil! Benieuwd waar ik al aan
+            heb gewerkt?
+          </p>
+          <a
+            href="portfolio.html"
+            class="mt-4 inline-flex items-center rounded-lg bg-neutral-700 px-4 py-2 font-inter text-sm font-semibold text-white shadow-md shadow-black/20 hover:bg-stone-300 hover:text-neutral-700 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:border dark:border-gray-200"
+          >
+            Bekijk mijn projecten
+          </a>
+        </aside>
+      </div>
+      <footer
+        class="grid grid-cols-1 items-end gap-4 border-t border-neutral-200 mt-6 pb-4 sm:grid-cols-3 dark:border-neutral-500"
+      >
+        <p class="text-center sm:col-start-2">
+          <a
+            href="contact.html"
+            class="block py-3 px-6 border-b font-inter font-semibold text-neutral-700 text-sm drop-shadow hover:text-black focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:text-white dark:border-neutral-500 dark:hover:text-gray-300"
+            >Contact</a
+          >
+        </p>
+        <div class="text-center leading-tight sm:col-start-3 sm:text-right">
+          <p class="font-inter text-xs">
+            &copy; <span data-jaar>2026</span> Ferre Van Hees
+          </p>
+          <p class="font-inter text-xs">Alle rechten voorbehouden.</p>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
