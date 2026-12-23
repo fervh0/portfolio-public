@@ -1,0 +1,18 @@
+{
+  "projecten": [
+    {
+      "titel": "WebWiz Project",
+      "samenvatting": "Simulatie van de verhuizing van een groeiend IT-bedrijf naar een nieuw kantoor.",
+      "afbeelding": "assets/images/WebWizProject.jpg",
+      "alt": "Donkere kantoormaquette met oranje netwerkkabels die van de werkplekken naar een open serverrack lopen. Links staat de naam WebWiz.",
+      "link": "project-netwerkbekabeling.html"
+    },
+    {
+      "titel": "Mijn portfoliowebsite",
+      "samenvatting": "Een persoonlijke website met meer info over mijzelf, mijn interesses en mijn projecten.",
+      "afbeelding": "assets/images/project-portfolio.jpg",
+      "alt": "Illustratie van het portfolio van Ferre Van Hees op een monitor met oranje kabels erbij.",
+      "link": "project-portfolio.html"
+    }
+  ]
+}
